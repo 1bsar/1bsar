@@ -1,16 +1,14 @@
-## Hi there 👋
+# 1bsar
 
-<!--
-**1bsar/1bsar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Independent finance research and valuation projects.
 
-Here are some ideas to get you started:
+Currently focused on valuation modeling, AI infrastructure, and event-driven market analysis.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Financial Modeling
+
+* [BTBT / WYFI NAV Dashboard](https://github.com/1bsar/BTBT-WYFI-NAV)
+* [BTBT Options Chart](https://github.com/1bsar/BTBT-Options-chart)
+
+## Investment Thesis
+
+* [BTBT Pre-Q1 Thesis](https://github.com/1bsar/BTBT-PreQ1-Thesis)
