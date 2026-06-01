@@ -1,14 +1,11 @@
-# 1bsar
-
 Independent finance research and valuation projects.
 
 Currently focused on valuation modeling, AI infrastructure, and event-driven market analysis.
 
 ## Financial Modeling
-
-* [BTBT / WYFI NAV Dashboard](https://github.com/1bsar/BTBT-WYFI-NAV)
-* [BTBT Options Chart](https://github.com/1bsar/BTBT-Options-chart)
+- [BTBT / WYFI NAV Dashboard](https://1bsar.github.io/BTBT-WYFI-NAV/)
+- [BTBT Options Chart](https://1bsar.github.io/BTBT-Options-chart/)
+- [S&P 500 Macro Fair Value Model](https://1bsar.github.io/SP500-Macro-Fair-Value-Model/)
 
 ## Investment Thesis
-
-* [BTBT Pre-Q1 Thesis](https://github.com/1bsar/BTBT-PreQ1-Thesis)
+- [BTBT Pre-Q1 Thesis](https://github.com/1bsar/BTBT-PreQ1-Thesis)
